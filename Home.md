@@ -12,4 +12,4 @@ We just happen to be on a project that can take advantage of a pooled instance l
 
 ### 3) Support for Enumerable types
 
-We know we want to support this but haven't decided how yet.  The goal is to support registering a collection of implementations that all support the same interface.
+We know we want to support this but haven't decided how yet.  The goal is to support registering a collection of implementations that all support the same interface.  Each implementation should be able to register themselves under the collection with their own lifetime instancing.
